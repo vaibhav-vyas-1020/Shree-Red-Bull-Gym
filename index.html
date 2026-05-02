@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shree Red Bull Gym</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-black text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-black/80 backdrop-blur-md z-50 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <h1 class="text-2xl font-bold text-red-500">Shree Red Bull Gym</h1>
+
+      <div class="hidden md:flex gap-8 text-sm uppercase tracking-wide">
+        <a href="#home" class="hover:text-red-500">Home</a>
+        <a href="#about" class="hover:text-red-500">About</a>
+        <a href="#plans" class="hover:text-red-500">Plans</a>
+        <a href="#trainers" class="hover:text-red-500">Trainers</a>
+        <a href="#gallery" class="hover:text-red-500">Gallery</a>
+        <a href="#contact" class="hover:text-red-500">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="relative h-screen flex items-center justify-center text-center overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop"
+      class="absolute inset-0 w-full h-full object-cover opacity-40">
+
+    <div class="relative z-10 px-6 max-w-5xl">
+      <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">
+        Build Your Dream Body At <span class="text-red-500">Red Bull Gym</span>
+      </h1>
+
+      <p class="mt-6 text-lg text-gray-300 max-w-3xl mx-auto">
+        Best gym in Naroda & Ahmedabad with premium equipment, expert trainers,
+        cardio zone, strength training, personal coaching and transformation programs.
+      </p>
+
+      <div class="mt-10 flex flex-col md:flex-row gap-5 justify-center">
+        <a href="#plans"
+          class="bg-red-500 hover:bg-red-600 transition px-8 py-4 rounded-2xl text-lg font-semibold">
+          View Membership Plans
+        </a>
+
+        <a href="https://wa.me/917069697070" target="_blank"
+          class="border border-white hover:bg-white hover:text-black transition px-8 py-4 rounded-2xl text-lg font-semibold">
+          Contact on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="py-16 bg-zinc-950 border-y border-zinc-800">
+    <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center px-6">
+      <div>
+        <h2 class="text-5xl font-bold text-red-500">500+</h2>
+        <p class="mt-2 text-gray-400">Active Members</p>
+      </div>
+
+      <div>
+        <h2 class="text-5xl font-bold text-red-500">15+</h2>
+        <p class="mt-2 text-gray-400">Expert Trainers</p>
+      </div>
+
+      <div>
+        <h2 class="text-5xl font-bold text-red-500">4.7★</h2>
+        <p class="mt-2 text-gray-400">Google Rating</p>
+      </div>
+
+      <div>
+        <h2 class="text-5xl font-bold text-red-500">24/7</h2>
+        <p class="mt-2 text-gray-400">Support & Guidance</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop"
+        class="rounded-3xl shadow-2xl">
+
+      <div>
+        <h2 class="text-5xl font-bold mb-6">
+          About <span class="text-red-500">Our Gym</span>
+        </h2>
+
+        <p class="text-gray-300 text-lg leading-relaxed">
+          Shree Red Bull Gym is one of the leading fitness centers in Naroda and Ahmedabad.
+          We focus on transformation, fitness discipline and a motivating workout environment.
+          Our gym includes modern workout machines, cardio area, weight training zone,
+          personal training, fat loss programs and bodybuilding guidance.
+        </p>
+
+        <div class="mt-8 flex gap-4 flex-wrap">
+          <button onclick="showMessage()"
+            class="bg-red-500 px-6 py-3 rounded-xl hover:bg-red-600 transition">
+            Book Free Trial
+          </button>
+
+          <a href="#contact"
+            class="border border-white px-6 py-3 rounded-xl hover:bg-white hover:text-black transition">
+            Visit Gym
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership Plans -->
+  <section id="plans" class="py-24 bg-zinc-950 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-5xl font-bold mb-16">
+        Membership <span class="text-red-500">Plans</span>
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-10">
+
+        <div class="bg-black border border-zinc-800 rounded-3xl p-10 shadow-xl">
+          <h3 class="text-3xl font-bold">Basic</h3>
+          <p class="text-5xl font-extrabold mt-6 text-red-500">₹999</p>
+          <p class="text-gray-400 mt-2">Per Month</p>
+
+          <ul class="mt-8 space-y-4 text-gray-300">
+            <li>✔ Gym Access</li>
+            <li>✔ Cardio Area</li>
+            <li>✔ Locker Facility</li>
+          </ul>
+
+          <button onclick="joinNow()"
+            class="mt-10 w-full bg-red-500 hover:bg-red-600 transition py-4 rounded-2xl font-semibold">
+            Join Now
+          </button>
+        </div>
+
+        <div class="bg-red-500 text-black rounded-3xl p-10 scale-105 shadow-2xl">
+          <h3 class="text-3xl font-bold">Premium</h3>
+          <p class="text-5xl font-extrabold mt-6">₹1999</p>
+          <p class="mt-2">Per Month</p>
+
+          <ul class="mt-8 space-y-4">
+            <li>✔ Personal Trainer</li>
+            <li>✔ Diet Guidance</li>
+            <li>✔ Transformation Plan</li>
+          </ul>
+
+          <button onclick="joinNow()"
+            class="mt-10 w-full bg-black text-white py-4 rounded-2xl font-semibold hover:bg-zinc-900 transition">
+            Get Premium
+          </button>
+        </div>
+
+        <div class="bg-black border border-zinc-800 rounded-3xl p-10 shadow-xl">
+          <h3 class="text-3xl font-bold">Yearly</h3>
+          <p class="text-5xl font-extrabold mt-6 text-red-500">₹9999</p>
+          <p class="text-gray-400 mt-2">Per Year</p>
+
+          <ul class="mt-8 space-y-4 text-gray-300">
+            <li>✔ Full Access</li>
+            <li>✔ Premium Support</li>
+            <li>✔ Transformation Tracking</li>
+          </ul>
+
+          <button onclick="joinNow()"
+            class="mt-10 w-full bg-red-500 hover:bg-red-600 transition py-4 rounded-2xl font-semibold">
+            Join Today
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Trainers -->
+  <section id="trainers" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-5xl font-bold mb-16">
+        Expert <span class="text-red-500">Trainers</span>
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-10">
+
+        <div class="bg-zinc-900 rounded-3xl overflow-hidden shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1567013127542-490d757e6349?q=80&w=1200&auto=format&fit=crop"
+            class="h-80 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold">Rahul Patel</h3>
+            <p class="text-red-500 mt-2">Strength Coach</p>
+          </div>
+        </div>
+
+        <div class="bg-zinc-900 rounded-3xl overflow-hidden shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1200&auto=format&fit=crop"
+            class="h-80 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold">Aman Verma</h3>
+            <p class="text-red-500 mt-2">Fat Loss Expert</p>
+          </div>
+        </div>
+
+        <div class="bg-zinc-900 rounded-3xl overflow-hidden shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1200&auto=format&fit=crop"
+            class="h-80 w-full object-cover">
+          <div class="p-6">
+            <h3 class="text-2xl font-bold">Jay Shah</h3>
+            <p class="text-red-500 mt-2">Bodybuilding Trainer</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-24 bg-zinc-950 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-5xl font-bold mb-16">
+        Gym <span class="text-red-500">Gallery</span>
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1200&auto=format&fit=crop"
+          class="rounded-3xl h-80 w-full object-cover hover:scale-105 transition duration-300">
+
+        <img src="https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?q=80&w=1200&auto=format&fit=crop"
+          class="rounded-3xl h-80 w-full object-cover hover:scale-105 transition duration-300">
+
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1200&auto=format&fit=crop"
+          class="rounded-3xl h-80 w-full object-cover hover:scale-105 transition duration-300">
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+
+      <div>
+        <h2 class="text-5xl font-bold mb-6">
+          Visit <span class="text-red-500">Our Gym</span>
+        </h2>
+
+        <p class="text-gray-300 text-lg leading-relaxed mb-6">
+          A-Block 3rd Floor, Pushpak Corner,
+          near Navvyug School Road,
+          Krishnanagar, Naroda, Ahmedabad.
+        </p>
+
+        <div class="space-y-4 text-lg">
+          <p>📞 070696 97070</p>
+          <p>📍 Ahmedabad, Gujarat</p>
+          <p>⏰ Open Till 11 PM</p>
+        </div>
+
+        <a href="https://www.google.com/maps" target="_blank"
+          class="inline-block mt-8 bg-red-500 px-8 py-4 rounded-2xl hover:bg-red-600 transition">
+          Open Location
+        </a>
+      </div>
+
+      <div class="rounded-3xl overflow-hidden shadow-2xl border border-zinc-800">
+        <iframe
+          src="https://maps.google.com/maps?q=Ahmedabad&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-zinc-950 border-t border-zinc-800 py-10 text-center">
+    <h3 class="text-3xl font-bold text-red-500">Shree Red Bull Gym</h3>
+    <p class="text-gray-500 mt-3">Best Gym in Naroda & Ahmedabad</p>
+  </footer>
+
+  <script>
+    function joinNow() {
+      alert('Thank you for your interest! Contact the gym for membership details.');
+    }
+
+    function showMessage() {
+      alert('Free trial booking feature can be connected with WhatsApp or forms.');
+    }
+  </script>
+
+</body>
+</html>
